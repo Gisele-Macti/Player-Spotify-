@@ -1,0 +1,82 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    display: flex; /* posiciona os elementos lado a lado dentro de um container*/
+    flex-direction: column; /*posiciona os elementos, dentro de um conteiner flexivel (coluna)*/
+    align-items: center; /*centalizo os elementos*/
+    justify-content: center;
+    height: 100vh;
+    background-color: #333;
+    color:#ddd;
+    font-family: "Montserrat", sans-serif;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+}
+
+ .descricao {
+    width: 300px;
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+.duracao {
+    width: 300px;
+    margin-top: 25px;
+}
+
+.barra {
+    width: 300px;
+    height: 6px;
+    border:1px solid #eee;
+    border-radius: 5px;
+    display:flex; /*sobrepõe as barras vazia e cheia*/
+    align-items: center;
+    justify-content: flex-start; /*empurra os elementos a esquerda*/
+}
+
+progress {
+    height: 6px; /*35 min*/
+    width: 0;
+    background-color: #333;
+}
+
+.ponto {
+    width: 20px;
+    height: 20px;
+    background-color: #eee; /* cor do quadrado*/
+    border-radius: 50%; /*quadrado virando circulo*/
+    margin-left: -10px; /*alinha a bolinha A ESQUERDA*/
+}
+
+.tempo {
+    display: flex;
+    width: 300px;
+    justify-content: space-between;
+}
+
+
+.botoes {
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.botao-play, .botao-pause { 
+    font-size: 50px;
+    cursor: pointer;
+}
+
+.setas {
+     font-size: 40px;
+}
+
+.botao-pause {
+    display: none;
+}
